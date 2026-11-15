@@ -1,1 +1,2 @@
 TinyObject is meant to simulate the smallest types of objects in your game. What "smallest" means exactly is purposefully vague, but it can be interpreted as massive objects that are subject to gravitational forces of much larger bodies and do not have a gravitational field themselves. Their position is integrated automatically every physics frame.
+Position and rotation is integrated using Euler's method.
