@@ -18,7 +18,7 @@ Required*
 #### void ApplyForce(Vector2 force)
 Applies a physical force to the object at it's center of mass, for one physics tick. The force is measured in Newtons. If you need to apply a constant force on an object, you should call this method every physics tick for as long as you need.
 #### void ApplyForce(Vector2 force, Vector2 offset)
-Works like [[#void ApplyForce(Vector2 force)]], but applies the force at the point offset from the body's center of mass by the given Vector2 offset. The offset is defined in local space coordinates.
+Works like #void-applyforcevector2-force, but applies the force at the point offset from the body's center of mass by the given Vector2 offset. The offset is defined in local space coordinates.
 #### void ApplyTorque(float torque)
 Applies a torque to the body, given in Newton-meters.
 #### Bounds2D GetBounds()
