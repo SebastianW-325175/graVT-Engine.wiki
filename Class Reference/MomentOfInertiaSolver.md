@@ -16,8 +16,8 @@ $$\text{MomentOfInertia} = \frac{\text{mass} \cdot ((\text{size}_y \cdot \text{s
 where:
 
 
-$mass:$ the mass, in kg, of the body, input by the user;
+$\text{mass:}$ the mass, in kg, of the body, input by the user;
 
-$size:$ two-dimensional vector comprised of the box's width and height, expressed by it's `size` property;
+$\text{size:}$ two-dimensional vector comprised of the box's width and height, expressed by it's `size` property;
 
-$scale:$ two-dimensional vector comprised of the local scale of the component, expressed by it's `transform.lossyScale` property.
+$\text{scale:}$ two-dimensional vector comprised of the local scale of the component, expressed by it's `transform.lossyScale` property.
